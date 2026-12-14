@@ -1,0 +1,25 @@
+# Unreal build output and caches
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# IDE folders
+.vs/
+.idea/
+.vscode/
+*.sln
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+
+# Secrets and local settings
+.env
+.env.*
+
+# Build logs and OS clutter
+*.log
+build*.log
+Thumbs.db
+.DS_Store
